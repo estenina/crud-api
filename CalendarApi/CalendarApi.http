@@ -1,0 +1,5 @@
+@CalendarApi_HostAddress = http://localhost:5053
+
+### Fetch all Calendar Events (R: Read)
+GET {{CalendarApi_HostAddress}}/events
+Accept: application/json
